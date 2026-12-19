@@ -1,0 +1,1 @@
+# ollama-commit-hook
